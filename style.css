@@ -1,0 +1,56 @@
+.nav-color{
+    background-color: rgba(230, 221, 210, 0.412);
+}
+.nav-link:hover{
+    background-color: rgb(230, 221, 210);
+    border-radius: 10px;
+}
+.carousel-item{
+    height: 600px;
+}
+.pro{
+    position: relative;
+}
+.pro .love{
+    position: absolute;
+    top: 10px;
+    left: 88%;
+    color: rgb(253, 18, 18);
+}
+.love:hover{
+    color: rgb(255, 21, 21);
+    transform: scale(2);
+}
+.stock{
+    position: absolute;
+    background-color: rgba(33, 6, 240, 0.599);
+    z-index: 5;
+    font-size: 15px;
+    padding: 5px 5px;
+    margin: 5px;
+    border-radius: 10px;
+    color: white;
+}
+.stock:hover{
+    background-color: green;
+}
+.hover:hover{
+   background-color: red;
+}
+.list li {
+    list-style: none;
+}
+.list li a{
+    text-decoration: none;
+}
+.img-zoom{
+    overflow: hidden;
+}
+.img-zoom img{
+    object-fit: cover;
+    transition: 0.7s;
+
+}
+.img-zoom img:hover{
+    transform: scale(1.1);
+}
